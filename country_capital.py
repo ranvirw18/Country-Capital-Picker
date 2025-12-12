@@ -71,14 +71,10 @@ def random_country_capital():
         display_random_capital["text"] = ""
         return
     
-    length1 = len(country_list)
-    random_index1 = random.randint(0, length1 - 1)
-    random_country = country_list[random_index1]
+    random_country = random.choice(country_list)
     display_random_country["text"] = "Random Country: " + random_country
     
-    length2 = len(capital_list)
-    random_index2 = random.randint(0, length2 - 1)
-    random_capital = capital_list[random_index2]
+    random_capital = random.choice(capital_list)
     display_random_capital["text"] = "Random Capital: " + random_capital
 
 btn1 = Button(root, text="Add Country and Capital", font=("Arial", 12, "bold"), bg="lightgreen", fg="black", command=country_capital_list)

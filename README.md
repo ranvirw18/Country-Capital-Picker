@@ -1,86 +1,121 @@
-Country–Capital Picker
+# 🌍 Country Capital Picker
 
-A simple and interactive Tkinter-based GUI application that allows users to enter countries and their capitals, maintain lists, and randomly pick one country and one capital.
-This small project is perfect for beginners learning Python, Tkinter, and event-driven programming.
+A modern, visually appealing **Tkinter-based GUI application** that allows users to manage countries and their capitals with a sleek dark-themed interface.
 
-🚀 Features
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-➕ Add any number of countries and capitals
+---
 
-📜 Automatically displays the list of all entries
+## ✨ Features
 
-🎲 Randomly picks a country and a capital
+| Feature | Description |
+|---------|-------------|
+| ➕ **Add Entries** | Add countries and capitals with validation |
+| 📜 **Scrollable Lists** | View entries in organized, scrollable listboxes |
+| 🎲 **Random Picker** | Randomly select a country and capital |
+| 🎨 **Modern Dark Theme** | Sleek UI with custom color palette |
+| ✨ **Hover Effects** | Interactive buttons with visual feedback |
+| ⌨️ **Keyboard Support** | Press Enter to quickly add entries |
+| ⚠️ **Input Validation** | Prevents empty submissions with alerts |
 
-🖥️ Simple and clean Tkinter UI
+---
 
-🎒 Beginner-friendly code structure
+## 📸 Preview
 
-📦 Requirements
+![App Preview](https://via.placeholder.com/400x300?text=Country+Capital+Picker)
 
-Make sure you have:
+*Replace with an actual screenshot of your app!*
 
-Python 3.x
+---
 
-Tkinter (comes pre-installed with standard Python)
+## 📦 Requirements
 
-▶️ How to Run the Application
+- **Python 3.x**
+- **Tkinter** (included with Python)
 
-Clone the repository:
+---
 
+## ▶️ Getting Started
+
+### 1. Clone the repository
+
+```bash
 git clone https://github.com/your-username/Country-Capital-Picker.git
+```
 
+### 2. Navigate to the folder
 
-Navigate into the folder:
-
+```bash
 cd Country-Capital-Picker
+```
 
+### 3. Run the application
 
-Run the script:
-
+```bash
 python country_capital.py
+```
 
-🧠 How It Works
+---
 
-The app does the following:
+## 🧠 How to Use
 
-User enters a country and capital
+1. **Enter a country** in the first input field
+2. **Enter its capital** in the second input field
+3. **Click "Add"** or press **Enter** to add to lists
+4. **View entries** in the scrollable listboxes
+5. **Click "Pick Random"** to get a random selection
 
-Clicks Add Country and Capital
+---
 
-The lists appear on screen
+## 📁 Project Structure
 
-Clicking Pick Random Country and Capital generates a random selection from the lists
-
-Tkinter handles the UI layout and event-based interactions
-
-📁 Project Structure
+```
 📦 Country-Capital-Picker
- ┣ 📜 country_capital.py
- ┗ 📜 README.md
+ ┣ 📜 country_capital.py    # Main application
+ ┗ 📜 README.md             # Documentation
+```
 
-🛠️ Technologies Used
+---
 
-Python
+## 🛠️ Built With
 
-Tkinter
+| Technology | Purpose |
+|------------|---------|
+| **Python** | Core programming language |
+| **Tkinter** | GUI framework |
+| **Random** | Random selection logic |
 
-Random module
+---
 
-🌱 Future Enhancements (Optional Ideas)
+## 🚀 Future Enhancements
 
-Save the country-capital pairs to a file
+- [ ] 💾 Save/Load data to JSON file
+- [ ] 🗑️ Delete selected entries
+- [ ] ✏️ Edit existing entries
+- [ ] 🎮 Quiz mode — match countries to capitals
+- [ ] 🔍 Search functionality
+- [ ] 📊 Entry counter display
+- [ ] 🌙 Light/Dark theme toggle
 
-Load data on startup
+---
 
-Add delete/edit functionality
+## 🤝 Contributing
 
-Improve UI styling
+Contributions are welcome!
 
-🤝 Contribution
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/new-feature`)
+3. Commit changes (`git commit -m 'Add new feature'`)
+4. Push to branch (`git push origin feature/new-feature`)
+5. Open a Pull Request
 
-Feel free to fork this repository and submit pull requests.
-Suggestions and improvements are always welcome!
+---
 
-📜 License
+## 📜 License
 
-This project is open-source and available under the MIT License.
+This project is open-source under the **MIT License**.
+
+---
+

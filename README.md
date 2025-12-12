@@ -1,86 +1,116 @@
-Country–Capital Picker
+# 🌍 Country–Capital Picker
 
-A simple and interactive Tkinter-based GUI application that allows users to enter countries and their capitals, maintain lists, and randomly pick one country and one capital.
-This small project is perfect for beginners learning Python, Tkinter, and event-driven programming.
+A simple and interactive **Tkinter-based GUI application** that allows users to enter countries and their capitals, maintain lists, and randomly pick one country and one capital.
 
-🚀 Features
+> Perfect for beginners learning Python, Tkinter, and event-driven programming!
 
-➕ Add any number of countries and capitals
+---
 
-📜 Automatically displays the list of all entries
+## ✨ Features
 
-🎲 Randomly picks a country and a capital
+| Feature | Description |
+|---------|-------------|
+| ➕ **Add Entries** | Add any number of countries and capitals |
+| 📜 **Live Display** | Automatically displays the list of all entries |
+| 🎲 **Random Picker** | Randomly picks a country and a capital |
+| 🖥️ **Clean UI** | Simple and intuitive Tkinter interface |
+| 🎒 **Beginner-Friendly** | Easy-to-understand code structure |
 
-🖥️ Simple and clean Tkinter UI
+---
 
-🎒 Beginner-friendly code structure
+## 📸 Preview
 
-📦 Requirements
+![App Preview](https://via.placeholder.com/400x300?text=Country+Capital+Picker)
 
-Make sure you have:
+*Replace with an actual screenshot of your app!*
 
-Python 3.x
+---
 
-Tkinter (comes pre-installed with standard Python)
+## 📦 Requirements
 
-▶️ How to Run the Application
+- **Python 3.x**
+- **Tkinter** (comes pre-installed with standard Python)
 
-Clone the repository:
+---
 
+## ▶️ Getting Started
+
+### 1. Clone the repository
+
+```bash
 git clone https://github.com/your-username/Country-Capital-Picker.git
+```
 
+### 2. Navigate into the folder
 
-Navigate into the folder:
-
+```bash
 cd Country-Capital-Picker
+```
 
+### 3. Run the application
 
-Run the script:
-
+```bash
 python country_capital.py
+```
 
-🧠 How It Works
+---
 
-The app does the following:
+## 🧠 How It Works
 
-User enters a country and capital
+1. Enter a **country name** in the first input field
+2. Enter the corresponding **capital name** in the second input field
+3. Click **"Add Country and Capital"** to add them to the lists
+4. View all added countries and capitals displayed on screen
+5. Click **"Pick Random Country and Capital"** to generate a random selection
 
-Clicks Add Country and Capital
+---
 
-The lists appear on screen
+## 📁 Project Structure
 
-Clicking Pick Random Country and Capital generates a random selection from the lists
-
-Tkinter handles the UI layout and event-based interactions
-
-📁 Project Structure
+```
 📦 Country-Capital-Picker
- ┣ 📜 country_capital.py
- ┗ 📜 README.md
+ ┣ 📜 country_capital.py    # Main application file
+ ┗ 📜 README.md             # Project documentation
+```
 
-🛠️ Technologies Used
+---
 
-Python
+## 🛠️ Built With
 
-Tkinter
+- **Python** — Programming language
+- **Tkinter** — GUI framework
+- **Random** — For random selection functionality
 
-Random module
+---
 
-🌱 Future Enhancements (Optional Ideas)
+## 🚀 Future Enhancements
 
-Save the country-capital pairs to a file
+- [ ] 💾 Save country-capital pairs to a file
+- [ ] 📂 Load data on startup
+- [ ] ✏️ Add delete/edit functionality
+- [ ] 🎨 Improve UI styling with themes
+- [ ] ✅ Input validation
 
-Load data on startup
+---
 
-Add delete/edit functionality
+## 🤝 Contributing
 
-Improve UI styling
+Contributions are welcome! Feel free to:
 
-🤝 Contribution
+1. Fork this repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-Feel free to fork this repository and submit pull requests.
-Suggestions and improvements are always welcome!
+---
 
-📜 License
+## 📜 License
 
-This project is open-source and available under the MIT License.
+This project is open-source and available under the **MIT License**.
+
+---
+
+<p align="center">
+  Made with ❤️ by <a href="https://github.com/your-username">Your Name</a>
+</p>

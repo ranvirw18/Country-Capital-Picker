@@ -27,7 +27,7 @@ Tkinter (comes pre-installed with standard Python)
 
 Clone the repository:
 
-git clone https://github.com/your-username/Country-Capital-Picker.git
+git clone https://github.com/ranvirw18/country_capital.py
 
 
 Navigate into the folder:

@@ -1,8 +1,10 @@
-# 🌍 Country–Capital Picker
+# 🌍 Country Capital Picker
 
-A simple and interactive **Tkinter-based GUI application** that allows users to enter countries and their capitals, maintain lists, and randomly pick one country and one capital.
+A modern, visually appealing **Tkinter-based GUI application** that allows users to manage countries and their capitals with a sleek dark-themed interface.
 
-> Perfect for beginners learning Python, Tkinter, and event-driven programming!
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ---
 
@@ -10,14 +12,13 @@ A simple and interactive **Tkinter-based GUI application** that allows users to 
 
 | Feature | Description |
 |---------|-------------|
-| ➕ **Add Entries** | Add any number of countries and capitals |
-| 📜 **Listbox Display** | Side-by-side listboxes for organized viewing |
-| 🎲 **Random Picker** | Randomly picks a country and a capital |
-| ✅ **Input Validation** | Prevents empty entries with user-friendly warnings |
-| 🛡️ **Crash Protection** | Safe handling of empty lists |
-| 🧹 **Auto-Clear** | Input fields clear automatically after adding |
-| 🖥️ **Clean UI** | Improved interface with better organization |
-| 🎒 **Beginner-Friendly** | Easy-to-understand code structure |
+| ➕ **Add Entries** | Add countries and capitals with validation |
+| 📜 **Scrollable Lists** | View entries in organized, scrollable listboxes |
+| 🎲 **Random Picker** | Randomly select a country and capital |
+| 🎨 **Modern Dark Theme** | Sleek UI with custom color palette |
+| ✨ **Hover Effects** | Interactive buttons with visual feedback |
+| ⌨️ **Keyboard Support** | Press Enter to quickly add entries |
+| ⚠️ **Input Validation** | Prevents empty submissions with alerts |
 
 ---
 
@@ -32,7 +33,7 @@ A simple and interactive **Tkinter-based GUI application** that allows users to 
 ## 📦 Requirements
 
 - **Python 3.x**
-- **Tkinter** (comes pre-installed with standard Python)
+- **Tkinter** (included with Python)
 
 ---
 
@@ -44,7 +45,7 @@ A simple and interactive **Tkinter-based GUI application** that allows users to 
 git clone https://github.com/your-username/Country-Capital-Picker.git
 ```
 
-### 2. Navigate into the folder
+### 2. Navigate to the folder
 
 ```bash
 cd Country-Capital-Picker
@@ -58,17 +59,13 @@ python country_capital.py
 
 ---
 
-## 🧠 How It Works
+## 🧠 How to Use
 
-1. Enter a **country name** in the first input field
-2. Enter the corresponding **capital name** in the second input field
-3. Click **"Add Country and Capital"** to add them to the lists
-4. View all added countries and capitals in side-by-side listboxes
-5. Input fields automatically clear after adding (ready for next entry!)
-6. Click **"Pick Random Country and Capital"** to generate a random selection
-7. Warning messages appear if you try to:
-   - Add empty entries
-   - Pick random items from empty lists
+1. **Enter a country** in the first input field
+2. **Enter its capital** in the second input field
+3. **Click "Add"** or press **Enter** to add to lists
+4. **View entries** in the scrollable listboxes
+5. **Click "Pick Random"** to get a random selection
 
 ---
 
@@ -76,57 +73,49 @@ python country_capital.py
 
 ```
 📦 Country-Capital-Picker
- ┣ 📜 country_capital.py    # Main application file
- ┗ 📜 README.md             # Project documentation
+ ┣ 📜 country_capital.py    # Main application
+ ┗ 📜 README.md             # Documentation
 ```
 
 ---
 
 ## 🛠️ Built With
 
-- **Python** — Programming language
-- **Tkinter** — GUI framework
-- **Random** — For random selection functionality
+| Technology | Purpose |
+|------------|---------|
+| **Python** | Core programming language |
+| **Tkinter** | GUI framework |
+| **Random** | Random selection logic |
 
 ---
 
 ## 🚀 Future Enhancements
 
-- [ ] 💾 Save country-capital pairs to a file
-- [ ] 📂 Load data on startup
-- [ ] ✏️ Add delete/edit functionality for existing entries
-- [ ] 🎨 Improve UI styling with themes and colors
-- [ ] 🔍 Add search/filter functionality
-- [ ] 📊 Display statistics (total pairs, etc.)
-
----
-
-## 🆕 Recent Improvements
-
-### Version 2.0 - UI and Bug Fixes
-- ✨ **New Listbox UI**: Replaced text labels with interactive listboxes for better visualization
-- 🐛 **Bug Fix**: Added validation to prevent empty inputs from being added
-- 🐛 **Bug Fix**: Fixed crash when clicking "Pick Random" on empty lists
-- 💡 **UX Enhancement**: Input fields now clear automatically after adding entries
-- 🎨 **Visual Updates**: Improved layout and increased window size for better usability
+- [ ] 💾 Save/Load data to JSON file
+- [ ] 🗑️ Delete selected entries
+- [ ] ✏️ Edit existing entries
+- [ ] 🎮 Quiz mode — match countries to capitals
+- [ ] 🔍 Search functionality
+- [ ] 📊 Entry counter display
+- [ ] 🌙 Light/Dark theme toggle
 
 ---
 
 ## 🤝 Contributing
 
-Contributions are welcome! Feel free to:
+Contributions are welcome!
 
-1. Fork this repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/new-feature`)
+3. Commit changes (`git commit -m 'Add new feature'`)
+4. Push to branch (`git push origin feature/new-feature`)
 5. Open a Pull Request
 
 ---
 
 ## 📜 License
 
-This project is open-source and available under the **MIT License**.
+This project is open-source under the **MIT License**.
 
 ---
 
